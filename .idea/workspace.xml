@@ -4,24 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="fbac583d-2366-4afd-bab5-9e2ecbef6001" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/final.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/AnimalAbstract.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/COLLECTIONS/list.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/COLLECTIONS/map.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/COLLECTIONS/set.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/GenericWrapperRegExp.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Interfaceproject.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/encap.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/fileHandling.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/javaconcepts.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/lambda.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/overload.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/sam.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/samenum.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/threadSample.java" afterDir="false" />
-    </list>
+    <list default="true" id="fbac583d-2366-4afd-bab5-9e2ecbef6001" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -37,6 +20,12 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/MonicaTamilraja/OOPS-CONCEPTS-SAMPLES.git",
+    "accountId": "c0ffa059-1b2d-4859-8070-687fe1c394f7"
+  }
+}]]></component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 1
 }</component>
@@ -45,36 +34,36 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Application.GenericWrapperRegExp.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Unnamed.executor&quot;: &quot;Run&quot;,
-    &quot;Application.concepts.executor&quot;: &quot;Run&quot;,
-    &quot;Application.dog$cat.executor&quot;: &quot;Run&quot;,
-    &quot;Application.dog.executor&quot;: &quot;Run&quot;,
-    &quot;Application.encap.executor&quot;: &quot;Run&quot;,
-    &quot;Application.lambda.executor&quot;: &quot;Run&quot;,
-    &quot;Application.list.executor&quot;: &quot;Run&quot;,
-    &quot;Application.main.executor&quot;: &quot;Debug&quot;,
-    &quot;Application.overload.executor&quot;: &quot;Run&quot;,
-    &quot;Application.project.executor&quot;: &quot;Run&quot;,
-    &quot;Application.sam.executor&quot;: &quot;Run&quot;,
-    &quot;Application.samenum.executor&quot;: &quot;Debug&quot;,
-    &quot;Application.sample.executor&quot;: &quot;Run&quot;,
-    &quot;Application.set.executor&quot;: &quot;Run&quot;,
-    &quot;Application.work.executor&quot;: &quot;Run&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;onboarding.tips.debug.path&quot;: &quot;C:/DGS SOFTWARE FOR IT/final/src/Main.java&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;SDKs&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.GenericWrapperRegExp.executor": "Run",
+    "Application.Unnamed.executor": "Run",
+    "Application.concepts.executor": "Run",
+    "Application.dog$cat.executor": "Run",
+    "Application.dog.executor": "Run",
+    "Application.encap.executor": "Run",
+    "Application.lambda.executor": "Run",
+    "Application.list.executor": "Run",
+    "Application.main.executor": "Debug",
+    "Application.overload.executor": "Run",
+    "Application.project.executor": "Run",
+    "Application.sam.executor": "Run",
+    "Application.samenum.executor": "Debug",
+    "Application.sample.executor": "Run",
+    "Application.set.executor": "Run",
+    "Application.work.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "onboarding.tips.debug.path": "C:/DGS SOFTWARE FOR IT/final/src/Main.java",
+    "project.structure.last.edited": "SDKs",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0"
   }
-}</component>
+}]]></component>
   <component name="RunManager" selected="Application.Unnamed">
     <configuration name="GenericWrapperRegExp" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="GenericWrapperRegExp" />
